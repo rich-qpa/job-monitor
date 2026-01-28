@@ -1,0 +1,20 @@
+# -*- coding: utf-8 -*-
+# UI Framework（核心）
+PyQt5>=5.15.0
+PyQt-Fluent-Widgets==1.7.0          # 你的版本，最新版可升级到 1.7.x 或更高，但注意兼容性
+darkdetect>=0.7.0                   # 暗黑模式检测
+
+# Scheduled Tasks
+APScheduler>=3.10.0
+
+# HTTP Requests & Utils
+requests>=2.31.0
+loguru>=0.7.0
+python-dotenv>=1.0.0
+
+# Database
+sqlalchemy>=2.0.0
+
+# Template Engine（如果用到 Jinja2 模板渲染）
+Jinja2>=3.1.0
+pywin32-ctypes>=0.2.3
